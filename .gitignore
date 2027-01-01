@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+*.pt
+*.mp4
+*.mkv
+*.webm
+data/
+outputs/
+.DS_Store

@@ -1,0 +1,16 @@
+[project]
+name = "sports-vision"
+version = "0.2.0"
+description = "Modular computer-vision biomechanics and event-timing platform for F1 pit stops and Dragon Boating."
+requires-python = ">=3.11"
+dependencies = [
+    "ultralytics>=8.3.0",
+    "opencv-python>=4.10.0",
+    "yt-dlp>=2024.12.0",
+    "numpy>=1.26.0",
+    "scipy>=1.13.0",
+    "matplotlib>=3.9.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
